@@ -39,6 +39,19 @@
     "author": "github-actions[bot]"
   },
   {
+    "repo": "v38.5.0",
+    "repo_slug": "aboutcode-org/scancode.io",
+    "repo_url": "https://github.com/aboutcode-org/scancode.io",
+    "tag": "v38.5.0",
+    "tag_url": "https://github.com/aboutcode-org/scancode.io/releases/tag/v38.5.0",
+    "published_at": "2026-12-10T09:04:41Z",
+    "releases_page_url": "https://github.com/aboutcode-org/scancode.io/releases",
+    "compare_url": "https://github.com/aboutcode-org/scancode.io/compare/v38.5.0...main",
+    "commits_since": 0,
+    "prerelease": false,
+    "author": "github-actions[bot]"
+  },
+  {
     "repo": "v6.1.1",
     "repo_slug": "aboutcode-org/dejacode",
     "repo_url": "https://github.com/aboutcode-org/dejacode",
@@ -60,19 +73,6 @@
     "published_at": "2026-12-07T18:23:01Z",
     "releases_page_url": "https://github.com/aboutcode-org/vulnerablecode/releases",
     "compare_url": "https://github.com/aboutcode-org/vulnerablecode/compare/v40.3.0...main",
-    "commits_since": 0,
-    "prerelease": false,
-    "author": "github-actions[bot]"
-  },
-  {
-    "repo": "v38.4.1",
-    "repo_slug": "aboutcode-org/scancode.io",
-    "repo_url": "https://github.com/aboutcode-org/scancode.io",
-    "tag": "v38.4.1",
-    "tag_url": "https://github.com/aboutcode-org/scancode.io/releases/tag/v38.4.1",
-    "published_at": "2026-12-02T15:19:25Z",
-    "releases_page_url": "https://github.com/aboutcode-org/scancode.io/releases",
-    "compare_url": "https://github.com/aboutcode-org/scancode.io/compare/v38.4.1...main",
     "commits_since": 0,
     "prerelease": false,
     "author": "github-actions[bot]"
