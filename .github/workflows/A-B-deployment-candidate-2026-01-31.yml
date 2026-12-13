@@ -56,9 +56,17 @@ jobs:
           cd website
           npm ci
 
+      # - name: Build Docusaurus site
+      #   env:
+      #     DEPLOY_TARGET: ${{ steps.set-target.outputs.target }}
+      #   run: |
+      #     cd website
+      #     npm run build
+
       - name: Build Docusaurus site
         env:
           DEPLOY_TARGET: ${{ steps.set-target.outputs.target }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cd website
           npm run build
